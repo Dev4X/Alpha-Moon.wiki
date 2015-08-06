@@ -1,3 +1,9 @@
+Aug 5 2015
+sqlite3 command line stuff
+http://stackoverflow.com/questions/18370219/how-to-use-adb-in-android-studio-to-view-an-sqlite-db
+https://www.sqlite.org/cli.html
+export sqlite db table to csv: http://stackoverflow.com/questions/5776660/export-from-sqlite-to-csv-using-shell-script
+
 July 19 2015
 ### Gradle:
 https://docs.gradle.org/current/userguide/installation.html
